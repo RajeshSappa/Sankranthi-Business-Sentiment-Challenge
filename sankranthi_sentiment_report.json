@@ -1,0 +1,352 @@
+{
+    "festival": {
+        "name": "Sankranthi 2027",
+        "dates": "January 14-17, 2027",
+        "significance": "Solar transition into Capricorn (Makara Rashi), marking the beginning of Uttarayana and a major harvest festival across South India."
+    },
+    "overall_sentiment": {
+        "cultural": {
+            "label": "Positive",
+            "confidence": 0.95,
+            "insights": [
+                "Deeply rooted cultural significance as a major family and harvest festival.",
+                "Regional variations in rituals (e.g., Pongal in Tamil Nadu, Ellu-Bella in Karnataka, Pedda Panduga in Telugu states) are well-documented.",
+                "High community engagement expected despite varying official holiday confirmations."
+            ]
+        },
+        "business": {
+            "label": "Mixed",
+            "confidence": 0.75,
+            "insights": [
+                "Retail sector shows growth potential driven by Gen Z spending and quick commerce.",
+                "High retail inflation (exceeding 6% in several states) and rising input costs create pressure on margins.",
+                "Consumer spending is shifting toward experiences and premiumization, requiring retailers to adapt strategies."
+            ]
+        },
+        "harvesting": {
+            "label": "Mixed",
+            "confidence": 0.7,
+            "insights": [
+                "Kharif season impacted by delayed monsoon and drought conditions in major agricultural regions.",
+                "Rice procurement volumes have declined in several states due to lower yields and reduced arrivals.",
+                "Farmers are holding back produce in anticipation of better prices, affecting market supply."
+            ]
+        }
+    },
+    "state_reports": [
+        {
+            "state": "Andhra Pradesh",
+            "business_regions": [
+                {
+                    "region": "Vijayawada",
+                    "cities": [
+                        "Vijayawada",
+                        "Guntur",
+                        "Godavari",
+                        "Visakhapatnam",
+                        "Tirupati",
+                        "Kurnool"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Food and Groceries",
+                        "Textiles",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Positive",
+                "confidence": 0.95,
+                "insights": [
+                    "Celebrated as Pedda Panduga over four days.",
+                    "Strong adherence to traditional customs like Bhogi fires, Muggulu, and cattle worship."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.7,
+                "insights": [
+                    "Retailers face pressure from high inflation (7.25% in Oct 2026).",
+                    "Shift toward quick commerce and digital discovery for festive shopping."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.65,
+                "insights": [
+                    "Kharif paddy acreage and yields impacted by weak monsoon conditions."
+                ]
+            },
+            "business_opportunities": [
+                "Demand for traditional festive foods and apparel.",
+                "Growth in quick commerce for last-minute gifting."
+            ],
+            "business_risks": [
+                "High food inflation impacting consumer purchasing power.",
+                "Supply chain disruptions due to lower crop yields."
+            ],
+            "evidence_ids": [
+                "T001",
+                "T002",
+                "T003",
+                "T004",
+                "T005"
+            ]
+        },
+        {
+            "state": "Telangana",
+            "business_regions": [
+                {
+                    "region": "Hyderabad",
+                    "cities": [
+                        "Hyderabad",
+                        "Warangal",
+                        "Karimnagar",
+                        "Nizamabad",
+                        "Khammam"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Food and Groceries",
+                        "Textiles",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Positive",
+                "confidence": 0.9,
+                "insights": [
+                    "Strong cultural alignment with Andhra Pradesh traditions.",
+                    "Official holiday status remains pending, but community observance is high."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.7,
+                "insights": [
+                    "High retail inflation (7.26%) impacting household budgets.",
+                    "Retailers focusing on inventory management to clear stock."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.65,
+                "insights": [
+                    "Government implementing AI-assisted agricultural support to mitigate climate risks.",
+                    "Kharif crop production affected by delayed monsoon."
+                ]
+            },
+            "business_opportunities": [
+                "Integration of digital agricultural services for farmers.",
+                "Experience-led retail spending."
+            ],
+            "business_risks": [
+                "High inflation reducing discretionary spending.",
+                "Agricultural output volatility."
+            ],
+            "evidence_ids": [
+                "T006",
+                "T007",
+                "T008",
+                "T009",
+                "T010"
+            ]
+        },
+        {
+            "state": "Tamil Nadu",
+            "business_regions": [
+                {
+                    "region": "Chennai",
+                    "cities": [
+                        "Chennai",
+                        "Coimbatore",
+                        "Madurai",
+                        "Thanjavur",
+                        "Salem"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Food and Groceries",
+                        "Textiles",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Positive",
+                "confidence": 0.95,
+                "insights": [
+                    "Thai Pongal is a major harvest festival with distinct rituals like boiling new rice."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.7,
+                "insights": [
+                    "Highest retail inflation among major states (7.29%).",
+                    "Retailers using aggressive promotions to drive footfall."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Negative",
+                "confidence": 0.8,
+                "insights": [
+                    "Significant reduction in rice procurement (2.87 lakh tonnes vs 7.51 lakh tonnes last year)."
+                ]
+            },
+            "business_opportunities": [
+                "High demand for traditional festive attire and home goods.",
+                "Tourism potential during the festival period."
+            ],
+            "business_risks": [
+                "Supply shortages in agricultural commodities.",
+                "High inflation dampening consumer sentiment."
+            ],
+            "evidence_ids": [
+                "T011",
+                "T012",
+                "T013",
+                "T014",
+                "T015",
+                "T016"
+            ]
+        },
+        {
+            "state": "Kerala",
+            "business_regions": [
+                {
+                    "region": "Kochi",
+                    "cities": [
+                        "Kochi",
+                        "Thrissur",
+                        "Palakkad",
+                        "Kozhikode",
+                        "Idukki"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Food and Groceries",
+                        "Textiles",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Neutral",
+                "confidence": 0.8,
+                "insights": [
+                    "Sankranthi is less central compared to Onam; focus is on local temple rituals."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Neutral",
+                "confidence": 0.6,
+                "insights": [
+                    "Market activity driven by general seasonal demand rather than specific Sankranthi spikes."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.6,
+                "insights": [
+                    "Crop outlook estimates revised downward due to monsoon variability."
+                ]
+            },
+            "business_opportunities": [
+                "Tourism and hospitality services.",
+                "Organic and specialty food products."
+            ],
+            "business_risks": [
+                "Agricultural production volatility.",
+                "Limited festive-specific retail growth."
+            ],
+            "evidence_ids": [
+                "T017",
+                "T018",
+                "T019",
+                "T020"
+            ]
+        },
+        {
+            "state": "Karnataka",
+            "business_regions": [
+                {
+                    "region": "Bengaluru",
+                    "cities": [
+                        "Bengaluru",
+                        "Mysuru",
+                        "Mandya",
+                        "Hubballi-Dharwad",
+                        "Belagavi"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Food and Groceries",
+                        "Textiles",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Positive",
+                "confidence": 0.9,
+                "insights": [
+                    "Strong tradition of exchanging Ellu-Bella and harvest celebrations."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Positive",
+                "confidence": 0.75,
+                "insights": [
+                    "Robust growth in organized and digital retail formats.",
+                    "High consumer spending potential in urban centers."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.65,
+                "insights": [
+                    "Kharif production impacted by drought conditions, though total foodgrain production remains resilient."
+                ]
+            },
+            "business_opportunities": [
+                "Expansion of digital commerce in Tier-2 cities.",
+                "Premiumization of festive food products."
+            ],
+            "business_risks": [
+                "Agricultural supply chain constraints.",
+                "Rising input costs for retailers."
+            ],
+            "evidence_ids": [
+                "T021",
+                "T022",
+                "T023",
+                "T024",
+                "T025"
+            ]
+        }
+    ],
+    "data_sources": [],
+    "data_quality": {
+        "collection_period": "2026-12-07",
+        "states_covered": 5,
+        "evidence_count": 25,
+        "limitations": [
+            "Official government holiday lists for 2027 are pending in some states.",
+            "Agricultural data is based on advance estimates and may be subject to revision.",
+            "Retail sentiment is inferred from broader festive trends rather than specific Sankranthi-only sales data."
+        ]
+    }
+}
